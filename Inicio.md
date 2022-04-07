@@ -1,1 +1,1 @@
-![](https://ibb.co/nzrg11Z)
+![Prototipo de la pagina de inicio](https://i.ibb.co/m6JDyy1/inicio.jpg)

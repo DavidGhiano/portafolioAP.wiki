@@ -1,1 +1,1 @@
-![Diseño del diagrama de clases](https://i.ibb.co/vczvnpq/Disenio-Diagrama-de-Clases.jpg)
+![Diseño del diagrama de clases](https://i.ibb.co/NjK3JRR/Disenio-Diagrama-de-Clases.jpg)

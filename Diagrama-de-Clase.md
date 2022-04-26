@@ -1,0 +1,1 @@
+![Diseño del diagrama de clases](https://ibb.co/YNjTsmQ)
